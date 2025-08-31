@@ -1,0 +1,10 @@
+{
+    "headerAd": {
+        "code": "<!-- Paste your Header Ad Code (e.g., 728x90) here -->",
+        "enabled": false
+    },
+    "footerAd": {
+        "code": "<!-- Paste your Footer Ad Code here -->",
+        "enabled": false
+    }
+}

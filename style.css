@@ -1,0 +1,53 @@
+/* --- PASTE ALL CSS FROM V4.2 HERE --- */
+/* THEN, add these new styles at the end of the file */
+
+/* --- Ad Containers --- */
+.ad-container {
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    min-height: 50px; /* So the space is reserved even if ad is blocked */
+}
+
+/* --- Admin Panel Tabs --- */
+.tabs {
+    overflow: hidden;
+    border-bottom: 1px solid var(--medium-gray);
+    margin-bottom: 20px;
+}
+.tab-link {
+    background-color: inherit;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    font-size: 17px;
+    font-weight: bold;
+    color: var(--dark-gray);
+}
+.tab-link:hover {
+    background-color: var(--medium-gray);
+}
+.tab-link.active {
+    background-color: var(--card-bg);
+    border-bottom: 3px solid var(--primary-color);
+    color: var(--primary-color);
+}
+.tab-content {
+    display: none;
+    padding: 6px 12px;
+}
+.admin-form-section {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    margin-bottom: 25px;
+    box-shadow: var(--shadow);
+}
+.switch-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

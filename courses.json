@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1,
+        "title": "Complete Guide to Digital Marketing",
+        "description": "Learn the A-Z of digital marketing, from SEO to PPC advertising.",
+        "imageUrl": "https://placehold.co/600x400/3498db/ffffff?text=Marketing",
+        "cpaLockerLink": "YOUR_CPAGRIP_LINK_HERE",
+        "downloadLink": "YOUR_DOWNLOAD_LINK_HERE",
+        "category": "Marketing",
+        "isFeatured": true,
+        "clickCount": 0
+    }
+]
